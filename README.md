@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-bunq is a European (Dutch) neobank offering personal and business accounts across the EU. Its Public API is a REST API over HTTPS (https://api.bunq.com/v1, sandbox https://public-api.sandbox.bunq.com/v1) that lets account holders and licensed third parties read accounts, initiate SEPA and internal payments, send and answer payment requests, manage cards, export statements, upload attachments, and subscribe to event callbacks. bunq uses a distinctive multi-step handshake - installation (register an RSA public key), device-server, then session-server - after which requests are RSA-signed with X-Bunq-Client-Signature and authenticated with a session token in X-Bunq-Client-Authentication.
+bunq is a Dutch‑based neobank that provides personal and business banking services across the European Union. Through its public REST API (https://api.bunq.com/v1 and sandbox https://public-api.sandbox.bunq.com/v1) developers can programmatically read account information, initiate SEPA and internal payments, create and answer payment requests, manage debit and credit cards, export statements, upload attachments, and subscribe to event callbacks. The API employs a multi‑step handshake involving RSA key registration, device‑server and session‑server authentication, with requests signed via X‑Bunq‑Client‑Signature and authenticated using X‑Bunq‑Client‑Authentication tokens. bunq emphasizes security, transparency and a modern banking experience, positioning itself as a fully digital bank for individuals and enterprises.
 
 **Areas:** Banking · Neobank · Payments · Account · SEPA · Open Banking · Fintech · Europe · Netherlands
 
@@ -204,7 +204,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [bunq Agentic Access](https://apis.io/agentic-access/bunq/bunq-agentic-access/)
 
-#### JSON Schema (120)
+#### JSON Schema (240)
 
 The data models the API reads and writes.
 
@@ -233,7 +233,7 @@ The data models the API reads and writes.
 - [BunqMeTabListing](https://apis.io/schemas/bunq/bunq-bunq-me-tab-listing/)
 - [BunqMeTabRead](https://apis.io/schemas/bunq/bunq-bunq-me-tab-read/)
 - [BunqMeTabResultResponseRead](https://apis.io/schemas/bunq/bunq-bunq-me-tab-result-response-read/)
-- …and 95 more published on APIs.io
+- …and 215 more published on APIs.io
 
 #### JSON-LD (1)
 
